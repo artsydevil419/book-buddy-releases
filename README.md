@@ -6,7 +6,10 @@ This page holds only the app's downloads.
 
 ## What it does
 
-- Find books on Goodreads and Open Library, with Goodreads star ratings, page counts, covers and series.
+- Find books on Goodreads, Audible and Open Library, including books out today and upcoming ones, with release dates, star ratings, page counts, narrators, covers and series.
+- Stella tells you when the next book in one of your series comes out.
+- Alt keyboard shortcuts for every button; press Alt+K to hear them all.
+- Updates itself: it checks this page and asks before installing a new version.
 - Shelves: Want to Read, Currently Reading, Read and Previously Read, plus your own shelves.
 - Track progress in pages, a percentage, or "chapter 3 of part 2". Audiobooks are tracked in hours and minutes.
 - Cat sounds you can hear on progress: paw steps every 10%, a purr when you're on schedule, a curious "mrrp?" when you're behind, and a meow when you finish.
@@ -18,7 +21,7 @@ This page holds only the app's downloads.
 
 Open the newest release under Releases and pick one:
 
-- **Windows:** download **BookBuddy-Windows-Portable-1.0.0.zip**, unzip it, and run **Book Buddy.exe** from the unzipped folder.
-- **Android:** download **BookBuddy-Android-1.0.0.apk** and open it. If Android asks, allow installs from your browser or file app.
+- **Windows:** download **the BookBuddy-Windows-Portable zip**, unzip it, and run **Book Buddy.exe** from the unzipped folder.
+- **Android:** download **the BookBuddy-Android APK** and open it. If Android asks, allow installs from your browser or file app.
 
-Book information comes from Goodreads (the top search matches) and Open Library, so searching needs an internet connection.
+Book information comes from Goodreads, Audible and Open Library, so searching needs an internet connection.
