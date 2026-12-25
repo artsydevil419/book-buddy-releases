@@ -7,6 +7,7 @@ This page holds only the app's downloads.
 ## What it does
 
 - Find books on Goodreads, Audible and Open Library, including books out today and upcoming ones, with release dates, star ratings, page counts, narrators, covers and series.
+- Open any book on Goodreads, Audible, Open Library or the Kindle store from its summary.
 - Stella tells you when the next book in one of your series comes out.
 - Alt keyboard shortcuts for every button; press Alt+K to hear them all.
 - Updates itself: it checks this page and asks before installing a new version.
