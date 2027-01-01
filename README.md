@@ -10,6 +10,8 @@ This page holds only the app's downloads.
 - Open any book on Goodreads, Audible, Open Library or the Kindle store from its summary.
 - Sync your shelf and reading progress between your computer, phone and browser with a private sync code. No account needed.
 - Press "I’ve finished this book" to move a book to Read and rate it in paws straight away.
+- Fix any book’s title, author, series, year, pages, genres and cover by looking it up, or let Stella clean up your whole shelf.
+- Track your Audible listening: listening time in Year in Books, and import your Audible history from Amazon’s data download.
 - Stella tells you when the next book in one of your series comes out.
 - Alt keyboard shortcuts for every button; press Alt+K to hear them all.
 - Updates itself: it checks this page and asks before installing a new version.
